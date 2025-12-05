@@ -1,0 +1,191 @@
+/* General Settings */
+body {
+    background-color: #1c1f2b;
+    color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    padding-top: 60px;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #333;
+    border: none;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.navbar .nav > li > a {
+    color: #ffce00 !important;
+    padding: 15px 20px;
+}
+
+.navbar .nav > li > a:hover,
+.navbar .nav > li > a.active {
+    color: #ffffff !important;
+    background-color: #1c1f2b !important;
+}
+
+.navbar .btn-danger {
+    margin-top: 8px;
+}
+
+/* Sidebar and Right Column */
+.leftcolumn {
+    width: 75%;
+}
+
+.rightcolumn {
+    width: 25%;
+    padding-left: 20px;
+}
+
+/* Card Styles */
+.card {
+    background-color: #282c34;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    margin-bottom: 20px;
+    color: #ffce00;
+    text-align: center;
+}
+
+.card_q {
+    background-color: #ffcccb; /* Pastelowy czerwony */
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(255, 0, 0, 0.8);
+    padding: 20px;
+    margin-bottom: 20px;
+    color: #9f0202;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Stylizacja sekcji Czasomierz */
+.card-countdown {
+    background-color: #ffd1dc; /* Pastelowy różowy */
+    color: #283618;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 15px rgba(255, 182, 193, 0.8); /* Delikatny różowy cień */
+    font-size: 18px;
+}
+
+.card-countdown h2 {
+    color: #ff69b4;
+}
+
+.card-section .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Colors for Cards */
+.card-green {
+    background-color: #00b26f;
+    color: #ffffff;
+}
+
+.card-yellow {
+    background-color: #ffd700;
+    color: #282828;
+}
+
+.card-blue {
+    background-color: #1e90ff;
+    color: #ffffff;
+}
+
+.card-red {
+    background-color: #e7606b;
+    color: #ffffff;
+}
+
+/* Modal Styling */
+.modal-content {
+    background-color: #ffeb3b; /* Jaskrawy żółty */
+    color: #000;
+    font-weight: bold;
+}
+
+.modal-header {
+    background-color: #f44336; /* Krzykliwy czerwony */
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.modal-body label {
+    font-weight: bold;
+    color: #d32f2f; /* Ciemnoczerwony dla kontrastu */
+}
+
+/* Table Styling */
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.table-dark {
+    width: 100%;
+    background-color: #333;
+    color: #f2f2f2;
+}
+
+.table-dark th {
+    background-color: #444;
+    color: #ffce00;
+    text-align: center;
+}
+
+.table-dark td, .table-dark th {
+    border-color: #555;
+    text-align: center;
+}
+
+.table-dark tbody tr:hover {
+    background-color: #555;
+}
+
+/* Avatar and User Info */
+.avatar-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+/* Footer Styling */
+.footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #333;
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 800px) {
+    .leftcolumn, .rightcolumn {
+        width: 100%;
+        padding: 0;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .table-dark th, .table-dark td {
+        font-size: 14px;
+    }
+}
