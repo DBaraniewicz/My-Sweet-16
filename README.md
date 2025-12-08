@@ -1,4 +1,4 @@
-# My Sweet 16 — Urodzony - Birthdays
+# My Sweet 16 — Urodziny - Birthdays
 
 Overview
 - **Name:** My Sweet 16 (project "Urodzony - Birthdays")
